@@ -17,6 +17,8 @@ Name | Type | Description | Notes
 **access_token_validity** | Option<**String**> | Tokens not valid on or after current time + this value (Format: hours=1;minutes=2;seconds=3). | [optional]
 **refresh_token_validity** | Option<**String**> | Tokens not valid on or after current time + this value (Format: hours=1;minutes=2;seconds=3). | [optional]
 **refresh_token_threshold** | Option<**String**> | When refreshing a token, if the refresh token is valid for less than this duration, it will be renewed. When set to seconds=0, token will always be renewed. (Format: hours=1;minutes=2;seconds=3). | [optional]
+**refresh_token_revoke_family_on_reuse** | Option<**bool**> | When a refresh token which has already been rotated is used again, revoke all refresh and access tokens issued from the same authorization. Reuse indicates that the token may have been stolen. | [optional]
+**refresh_token_reuse_grace_period** | Option<**String**> | Allow the most recently rotated refresh token to be used again for this duration without revoking its family, for clients which retry or send concurrent refresh requests. Only applies when revoking the family on reuse is enabled. (Format: hours=1;minutes=2;seconds=3). | [optional]
 **include_claims_in_id_token** | Option<**bool**> | Include User claims from scopes in the id_token, for applications that don't access the userinfo endpoint. | [optional]
 **signing_key** | Option<**uuid::Uuid**> | Key used to sign the tokens. | [optional]
 **encryption_key** | Option<**uuid::Uuid**> | Key used to encrypt the tokens. When set, tokens will be encrypted and returned as JWEs. | [optional]
