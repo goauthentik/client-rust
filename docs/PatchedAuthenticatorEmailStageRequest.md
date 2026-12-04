@@ -17,7 +17,7 @@ Name | Type | Description | Notes
 **timeout** | Option<**i32**> |  | [optional]
 **from_address** | Option<**String**> |  | [optional]
 **subject** | Option<**String**> |  | [optional]
-**token_expiry** | Option<**String**> | Time the token sent is valid (Format: hours=3,minutes=17,seconds=300). | [optional]
+**token_expiry** | Option<**String**> | Time the token sent is valid (Format: hours=3;minutes=17;seconds=300). | [optional]
 **template** | Option<**String**> |  | [optional]
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

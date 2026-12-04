@@ -9,7 +9,7 @@ Name | Type | Description | Notes
 **default_user_change_name** | Option<**bool**> | Enable the ability for users to change their name. | [optional]
 **default_user_change_email** | Option<**bool**> | Enable the ability for users to change their email address. | [optional]
 **default_user_change_username** | Option<**bool**> | Enable the ability for users to change their username. | [optional]
-**event_retention** | Option<**String**> | Events will be deleted after this duration.(Format: weeks=3;days=2;hours=3,seconds=2). | [optional]
+**event_retention** | Option<**String**> | Events will be deleted after this duration.(Format: weeks=3;days=2;hours=3;seconds=2). | [optional]
 **reputation_lower_limit** | Option<**i32**> | Reputation cannot decrease lower than this value. Zero or negative. | [optional]
 **reputation_upper_limit** | Option<**u32**> | Reputation cannot increase higher than this value. Zero or positive. | [optional]
 **footer_links** | Option<**serde_json::Value**> |  | [optional]

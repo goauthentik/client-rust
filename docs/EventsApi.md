@@ -284,7 +284,7 @@ Get event stats for specified filters and count steps
 
 Name | Type | Description  | Required | Notes
 ------------- | ------------- | ------------- | ------------- | -------------
-**count_steps** | [**Vec<String>**](String.md) | Timedelta, format of 'weeks=3;days=2;hours=3,seconds=2' | [required] |
+**count_steps** | [**Vec<String>**](String.md) | Timedelta, format of 'weeks=3;days=2;hours=3;seconds=2' | [required] |
 **action** | Option<**String**> |  |  |
 **actions** | Option<[**Vec<models::EventActions>**](Models__EventActions.md)> |  |  |
 **brand_name** | Option<**String**> | Brand name |  |

@@ -29,7 +29,7 @@ pub struct SettingsRequest {
     /// Enable the ability for users to change their username.
     #[serde(rename = "default_user_change_username", skip_serializing_if = "Option::is_none")]
     pub default_user_change_username: Option<bool>,
-    /// Events will be deleted after this duration.(Format: weeks=3;days=2;hours=3,seconds=2).
+    /// Events will be deleted after this duration.(Format: weeks=3;days=2;hours=3;seconds=2).
     #[serde(rename = "event_retention", skip_serializing_if = "Option::is_none")]
     pub event_retention: Option<String>,
     /// Reputation cannot decrease lower than this value. Zero or negative.

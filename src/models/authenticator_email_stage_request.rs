@@ -47,7 +47,7 @@ pub struct AuthenticatorEmailStageRequest {
     pub from_address: Option<String>,
     #[serde(rename = "subject", skip_serializing_if = "Option::is_none")]
     pub subject: Option<String>,
-    /// Time the token sent is valid (Format: hours=3,minutes=17,seconds=300).
+    /// Time the token sent is valid (Format: hours=3;minutes=17;seconds=300).
     #[serde(rename = "token_expiry", skip_serializing_if = "Option::is_none")]
     pub token_expiry: Option<String>,
     #[serde(rename = "template", skip_serializing_if = "Option::is_none")]

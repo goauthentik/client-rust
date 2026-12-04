@@ -16,7 +16,7 @@ use serde::{Deserialize, Serialize};
 pub struct NotificationRuleRequest {
     #[serde(rename = "name")]
     pub name: String,
-    /// Select which transports should be used to notify the user. If none are selected, the notification will only be shown in the authentik UI.
+    /// Select which transports should be used to notify the user. Select a transport in Local mode to show the notification in the authentik UI. If none are selected, no notification is created.
     #[serde(rename = "transports", skip_serializing_if = "Option::is_none")]
     pub transports: Option<Vec<uuid::Uuid>>,
     /// Controls which severity level the created notifications will have.
