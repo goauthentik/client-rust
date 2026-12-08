@@ -33,8 +33,8 @@ pub struct UserExpirationRule {
         skip_serializing_if = "Option::is_none"
     )]
     pub group: Option<Option<uuid::Uuid>>,
-    #[serde(rename = "group_obj")]
-    pub group_obj: models::UserExpirationRuleGroup,
+    #[serde(rename = "group_obj", deserialize_with = "Option::deserialize")]
+    pub group_obj: Option<models::UserExpirationRuleGroup>,
     /// Only expire users of these types. Service accounts are excluded by default.
     #[serde(rename = "user_types", skip_serializing_if = "Option::is_none")]
     pub user_types: Option<Vec<models::UserTypeEnum>>,
@@ -67,7 +67,11 @@ pub struct UserExpirationRule {
 
 impl UserExpirationRule {
     /// Mixin to validate that a valid enterprise license exists before allowing to save the object
-    pub fn new(pbm_uuid: uuid::Uuid, name: String, group_obj: models::UserExpirationRuleGroup) -> UserExpirationRule {
+    pub fn new(
+        pbm_uuid: uuid::Uuid,
+        name: String,
+        group_obj: Option<models::UserExpirationRuleGroup>,
+    ) -> UserExpirationRule {
         UserExpirationRule {
             pk: None,
             pbm_uuid,

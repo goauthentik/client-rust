@@ -33,16 +33,16 @@ pub struct UserOffboarding {
     pub revoke_tokens: Option<bool>,
     #[serde(rename = "status")]
     pub status: models::OffboardingStatusEnum,
-    #[serde(rename = "created_by_obj")]
-    pub created_by_obj: models::PartialUser,
+    #[serde(rename = "created_by_obj", deserialize_with = "Option::deserialize")]
+    pub created_by_obj: Option<models::PartialUser>,
     #[serde(rename = "created_at")]
     pub created_at: chrono::DateTime<chrono::FixedOffset>,
     #[serde(rename = "executed_at", deserialize_with = "Option::deserialize")]
     pub executed_at: Option<chrono::DateTime<chrono::FixedOffset>>,
     #[serde(rename = "rule", deserialize_with = "Option::deserialize")]
     pub rule: Option<uuid::Uuid>,
-    #[serde(rename = "rule_obj")]
-    pub rule_obj: models::PartialUserExpirationRule,
+    #[serde(rename = "rule_obj", deserialize_with = "Option::deserialize")]
+    pub rule_obj: Option<models::PartialUserExpirationRule>,
     #[serde(rename = "generated")]
     pub generated: bool,
 }
@@ -55,11 +55,11 @@ impl UserOffboarding {
         user_obj: models::PartialUser,
         scheduled_at: chrono::DateTime<chrono::FixedOffset>,
         status: models::OffboardingStatusEnum,
-        created_by_obj: models::PartialUser,
+        created_by_obj: Option<models::PartialUser>,
         created_at: chrono::DateTime<chrono::FixedOffset>,
         executed_at: Option<chrono::DateTime<chrono::FixedOffset>>,
         rule: Option<uuid::Uuid>,
-        rule_obj: models::PartialUserExpirationRule,
+        rule_obj: Option<models::PartialUserExpirationRule>,
         generated: bool,
     ) -> UserOffboarding {
         UserOffboarding {
