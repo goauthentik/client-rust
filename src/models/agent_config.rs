@@ -30,6 +30,9 @@ pub struct AgentConfig {
     pub nss_gid_offset: i32,
     #[serde(rename = "auth_terminate_session_on_expiry")]
     pub auth_terminate_session_on_expiry: bool,
+    /// Slugs of flows with an endpoint stage bound to this connector
+    #[serde(rename = "endpoint_flows")]
+    pub endpoint_flows: Vec<String>,
     #[serde(rename = "system_config")]
     pub system_config: models::Config,
     #[serde(rename = "license_status", deserialize_with = "Option::deserialize")]
@@ -47,6 +50,7 @@ impl AgentConfig {
         nss_uid_offset: i32,
         nss_gid_offset: i32,
         auth_terminate_session_on_expiry: bool,
+        endpoint_flows: Vec<String>,
         system_config: models::Config,
         license_status: Option<models::LicenseStatusEnum>,
     ) -> AgentConfig {
@@ -59,6 +63,7 @@ impl AgentConfig {
             nss_uid_offset,
             nss_gid_offset,
             auth_terminate_session_on_expiry,
+            endpoint_flows,
             system_config,
             license_status,
         }
