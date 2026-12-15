@@ -134,8 +134,6 @@ pub enum AppEnum {
     AuthentikStagesUserWrite,
     #[serde(rename = "authentik.tasks.schedules")]
     AuthentikTasksSchedules,
-    #[serde(rename = "authentik.tenants")]
-    AuthentikTenants,
     #[serde(rename = "authentik.brands")]
     AuthentikBrands,
     #[serde(rename = "authentik.blueprints")]
@@ -245,7 +243,6 @@ impl std::fmt::Display for AppEnum {
             Self::AuthentikStagesUserLogout => write!(f, "authentik.stages.user_logout"),
             Self::AuthentikStagesUserWrite => write!(f, "authentik.stages.user_write"),
             Self::AuthentikTasksSchedules => write!(f, "authentik.tasks.schedules"),
-            Self::AuthentikTenants => write!(f, "authentik.tenants"),
             Self::AuthentikBrands => write!(f, "authentik.brands"),
             Self::AuthentikBlueprints => write!(f, "authentik.blueprints"),
             Self::AuthentikEnterpriseAgents => write!(f, "authentik.enterprise.agents"),

@@ -24,6 +24,8 @@ Name | Type | Description | Notes
 **auth_oauth_token_expires** | Option<**chrono::DateTime<chrono::FixedOffset>**> |  | [readonly]
 **auth_oauth_url_callback** | Option<**String**> |  | [readonly]
 **auth_oauth_url_start** | Option<**String**> |  | [readonly]
+**user_delete_action** | Option<[**models::OutgoingSyncDeleteAction**](OutgoingSyncDeleteAction.md)> |  | [optional]
+**group_delete_action** | Option<[**models::OutgoingSyncDeleteAction**](OutgoingSyncDeleteAction.md)> |  | [optional]
 **compatibility_mode** | Option<[**models::CompatibilityModeEnum**](CompatibilityModeEnum.md)> | Alter authentik behavior for vendor-specific SCIM implementations. | [optional]
 **service_provider_config_cache_timeout** | Option<**String**> | Cache duration for ServiceProviderConfig responses. Set minutes=0 to disable. | [optional]
 **exclude_users_service_account** | Option<**bool**> |  | [optional]

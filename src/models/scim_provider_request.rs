@@ -48,6 +48,10 @@ pub struct ScimProviderRequest {
     /// Additional OAuth parameters, such as grant_type
     #[serde(rename = "auth_oauth_params", skip_serializing_if = "Option::is_none")]
     pub auth_oauth_params: Option<std::collections::HashMap<String, serde_json::Value>>,
+    #[serde(rename = "user_delete_action", skip_serializing_if = "Option::is_none")]
+    pub user_delete_action: Option<models::OutgoingSyncDeleteAction>,
+    #[serde(rename = "group_delete_action", skip_serializing_if = "Option::is_none")]
+    pub group_delete_action: Option<models::OutgoingSyncDeleteAction>,
     /// Alter authentik behavior for vendor-specific SCIM implementations.
     #[serde(rename = "compatibility_mode", skip_serializing_if = "Option::is_none")]
     pub compatibility_mode: Option<models::CompatibilityModeEnum>,
@@ -91,6 +95,8 @@ impl ScimProviderRequest {
             auth_basic_password: None,
             auth_oauth: None,
             auth_oauth_params: None,
+            user_delete_action: None,
+            group_delete_action: None,
             compatibility_mode: None,
             service_provider_config_cache_timeout: None,
             exclude_users_service_account: None,

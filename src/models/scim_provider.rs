@@ -76,6 +76,10 @@ pub struct ScimProvider {
     pub auth_oauth_url_callback: Option<String>,
     #[serde(rename = "auth_oauth_url_start", deserialize_with = "Option::deserialize")]
     pub auth_oauth_url_start: Option<String>,
+    #[serde(rename = "user_delete_action", skip_serializing_if = "Option::is_none")]
+    pub user_delete_action: Option<models::OutgoingSyncDeleteAction>,
+    #[serde(rename = "group_delete_action", skip_serializing_if = "Option::is_none")]
+    pub group_delete_action: Option<models::OutgoingSyncDeleteAction>,
     /// Alter authentik behavior for vendor-specific SCIM implementations.
     #[serde(rename = "compatibility_mode", skip_serializing_if = "Option::is_none")]
     pub compatibility_mode: Option<models::CompatibilityModeEnum>,
@@ -142,6 +146,8 @@ impl ScimProvider {
             auth_oauth_token_expires,
             auth_oauth_url_callback,
             auth_oauth_url_start,
+            user_delete_action: None,
+            group_delete_action: None,
             compatibility_mode: None,
             service_provider_config_cache_timeout: None,
             exclude_users_service_account: None,

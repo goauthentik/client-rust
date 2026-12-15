@@ -15,6 +15,8 @@ Name | Type | Description | Notes
 **auth_basic_password** | Option<**String**> | Password used for Basic authentication | [optional]
 **auth_oauth** | Option<**uuid::Uuid**> | OAuth Source used for authentication | [optional]
 **auth_oauth_params** | Option<**std::collections::HashMap<String, serde_json::Value>**> | Additional OAuth parameters, such as grant_type | [optional]
+**user_delete_action** | Option<[**models::OutgoingSyncDeleteAction**](OutgoingSyncDeleteAction.md)> |  | [optional]
+**group_delete_action** | Option<[**models::OutgoingSyncDeleteAction**](OutgoingSyncDeleteAction.md)> |  | [optional]
 **compatibility_mode** | Option<[**models::CompatibilityModeEnum**](CompatibilityModeEnum.md)> | Alter authentik behavior for vendor-specific SCIM implementations. | [optional]
 **service_provider_config_cache_timeout** | Option<**String**> | Cache duration for ServiceProviderConfig responses. Set minutes=0 to disable. | [optional]
 **exclude_users_service_account** | Option<**bool**> |  | [optional]
