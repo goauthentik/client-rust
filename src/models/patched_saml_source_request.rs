@@ -11,7 +11,7 @@
 use crate::models;
 use serde::{Deserialize, Serialize};
 
-/// PatchedSamlSourceRequest : SAMLSource Serializer
+/// PatchedSamlSourceRequest : SAMLSource Serializer.
 #[derive(Clone, Default, Debug, PartialEq, Serialize, Deserialize)]
 pub struct PatchedSamlSourceRequest {
     /// Source's display Name.
@@ -63,6 +63,9 @@ pub struct PatchedSamlSourceRequest {
     /// Also known as Entity ID. Defaults to the Metadata URL.
     #[serde(rename = "issuer_override", skip_serializing_if = "Option::is_none")]
     pub issuer_override: Option<String>,
+    /// URL of the Identity Provider's metadata. When set, the source's settings are periodically updated from this metadata.
+    #[serde(rename = "metadata_url", skip_serializing_if = "Option::is_none")]
+    pub metadata_url: Option<String>,
     /// URL that the initial Login request is sent to.
     #[serde(rename = "sso_url", skip_serializing_if = "Option::is_none")]
     pub sso_url: Option<String>,
@@ -123,7 +126,7 @@ pub struct PatchedSamlSourceRequest {
 }
 
 impl PatchedSamlSourceRequest {
-    /// SAMLSource Serializer
+    /// SAMLSource Serializer.
     pub fn new() -> PatchedSamlSourceRequest {
         PatchedSamlSourceRequest {
             name: None,
@@ -141,6 +144,7 @@ impl PatchedSamlSourceRequest {
             group_matching_mode: None,
             pre_authentication_flow: None,
             issuer_override: None,
+            metadata_url: None,
             sso_url: None,
             slo_url: None,
             allow_idp_initiated: None,

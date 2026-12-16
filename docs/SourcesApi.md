@@ -3022,7 +3022,7 @@ Name | Type | Description  | Required | Notes
 
 ## sources_saml_list
 
-> models::PaginatedSamlSourceList sources_saml_list(allow_idp_initiated, authentication_flow, binding_type, digest_algorithm, enabled, enrollment_flow, force_authn, issuer_override, managed, name, name_id_policy, ordering, page, page_size, pbm_uuid, policy_engine_mode, pre_authentication_flow, search, signature_algorithm, signed_assertion, signed_response, signing_kp, slo_url, slug, sso_url, temporary_user_delete_after, user_matching_mode, verification_kp)
+> models::PaginatedSamlSourceList sources_saml_list(allow_idp_initiated, authentication_flow, binding_type, digest_algorithm, enabled, enrollment_flow, force_authn, issuer_override, managed, metadata_url, name, name_id_policy, ordering, page, page_size, pbm_uuid, policy_engine_mode, pre_authentication_flow, search, signature_algorithm, signed_assertion, signed_response, signing_kp, slo_url, slug, sso_url, temporary_user_delete_after, user_matching_mode, verification_kp)
 
 
 SAMLSource Viewset
@@ -3041,6 +3041,7 @@ Name | Type | Description  | Required | Notes
 **force_authn** | Option<**bool**> |  |  |
 **issuer_override** | Option<**String**> |  |  |
 **managed** | Option<**String**> |  |  |
+**metadata_url** | Option<**String**> |  |  |
 **name** | Option<**String**> |  |  |
 **name_id_policy** | Option<**String**> |  |  |
 **ordering** | Option<**String**> | Which field to use when ordering the results. |  |

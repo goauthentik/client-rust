@@ -11,7 +11,7 @@
 use crate::models;
 use serde::{Deserialize, Serialize};
 
-/// SamlSource : SAMLSource Serializer
+/// SamlSource : SAMLSource Serializer.
 #[derive(Clone, Default, Debug, PartialEq, Serialize, Deserialize)]
 pub struct SamlSource {
     #[serde(rename = "pk")]
@@ -87,9 +87,12 @@ pub struct SamlSource {
     /// Get the resolved Issuer, falling back to the metadata URL when unset
     #[serde(rename = "url_issuer")]
     pub url_issuer: String,
+    /// URL of the Identity Provider's metadata. When set, the source's settings are periodically updated from this metadata.
+    #[serde(rename = "metadata_url", skip_serializing_if = "Option::is_none")]
+    pub metadata_url: Option<String>,
     /// URL that the initial Login request is sent to.
-    #[serde(rename = "sso_url")]
-    pub sso_url: String,
+    #[serde(rename = "sso_url", skip_serializing_if = "Option::is_none")]
+    pub sso_url: Option<String>,
     /// Optional URL if your IDP supports Single-Logout.
     #[serde(
         rename = "slo_url",
@@ -147,7 +150,7 @@ pub struct SamlSource {
 }
 
 impl SamlSource {
-    /// SAMLSource Serializer
+    /// SAMLSource Serializer.
     pub fn new(
         pk: uuid::Uuid,
         name: String,
@@ -161,7 +164,6 @@ impl SamlSource {
         icon_themed_urls: Option<models::ThemedUrls>,
         pre_authentication_flow: uuid::Uuid,
         url_issuer: String,
-        sso_url: String,
     ) -> SamlSource {
         SamlSource {
             pk,
@@ -188,7 +190,8 @@ impl SamlSource {
             pre_authentication_flow,
             issuer_override: None,
             url_issuer,
-            sso_url,
+            metadata_url: None,
+            sso_url: None,
             slo_url: None,
             allow_idp_initiated: None,
             force_authn: None,

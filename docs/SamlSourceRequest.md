@@ -19,7 +19,8 @@ Name | Type | Description | Notes
 **group_matching_mode** | Option<[**models::GroupMatchingModeEnum**](GroupMatchingModeEnum.md)> | How the source determines if an existing group should be used or a new group created. | [optional]
 **pre_authentication_flow** | **uuid::Uuid** | Flow used before authentication. | 
 **issuer_override** | Option<**String**> | Also known as Entity ID. Defaults to the Metadata URL. | [optional]
-**sso_url** | **String** | URL that the initial Login request is sent to. | 
+**metadata_url** | Option<**String**> | URL of the Identity Provider's metadata. When set, the source's settings are periodically updated from this metadata. | [optional]
+**sso_url** | Option<**String**> | URL that the initial Login request is sent to. | [optional]
 **slo_url** | Option<**String**> | Optional URL if your IDP supports Single-Logout. | [optional]
 **allow_idp_initiated** | Option<**bool**> | Allows authentication flows initiated by the IdP. This can be a security risk, as no validation of the request ID is done. | [optional]
 **force_authn** | Option<**bool**> | When enabled, the IdP will re-authenticate the user even if a session exists. | [optional]

@@ -6828,6 +6828,7 @@ pub async fn sources_saml_list(
     force_authn: Option<bool>,
     issuer_override: Option<&str>,
     managed: Option<&str>,
+    metadata_url: Option<&str>,
     name: Option<&str>,
     name_id_policy: Option<&str>,
     ordering: Option<&str>,
@@ -6858,6 +6859,7 @@ pub async fn sources_saml_list(
     let p_query_force_authn = force_authn;
     let p_query_issuer_override = issuer_override;
     let p_query_managed = managed;
+    let p_query_metadata_url = metadata_url;
     let p_query_name = name;
     let p_query_name_id_policy = name_id_policy;
     let p_query_ordering = ordering;
@@ -6907,6 +6909,9 @@ pub async fn sources_saml_list(
     }
     if let Some(ref param_value) = p_query_managed {
         req_builder = req_builder.query(&[("managed", &param_value.to_string())]);
+    }
+    if let Some(ref param_value) = p_query_metadata_url {
+        req_builder = req_builder.query(&[("metadata_url", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_name {
         req_builder = req_builder.query(&[("name", &param_value.to_string())]);
