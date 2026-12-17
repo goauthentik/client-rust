@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 **enabled** | Option<**bool**> |  | [optional]
 **activity_basis** | Option<[**models::ActivityBasisEnum**](ActivityBasisEnum.md)> | Measure inactivity from the last login or successful user activity. | [optional]
 **group** | Option<**uuid::Uuid**> | Only expire members of this group (including descendant groups). Leave empty to apply to every user. | [optional]
-**group_obj** | [**models::UserExpirationRuleGroup**](UserExpirationRuleGroup.md) |  | [readonly]
+**group_obj** | Option<[**models::UserExpirationRuleGroup**](UserExpirationRuleGroup.md)> |  | [readonly]
 **user_types** | Option<[**Vec<models::UserTypeEnum>**](UserTypeEnum.md)> | Only expire users of these types. Service accounts are excluded by default. | [optional]
 **inactivity_duration** | Option<**String**> | How long a user may be inactive before they are expired. | [optional]
 **action** | Option<[**models::OffboardingActionEnum**](OffboardingActionEnum.md)> |  | [optional]
