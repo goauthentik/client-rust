@@ -11,7 +11,6 @@
 use crate::models;
 use serde::{Deserialize, Serialize};
 
-///
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Hash, Serialize, Deserialize)]
 pub enum SignatureAlgorithmEnum {
     #[serde(rename = "http://www.w3.org/2000/09/xmldsig#rsa-sha1")]
