@@ -1670,13 +1670,13 @@ pub async fn policies_dummy_list(
     let mut req_builder = configuration.client.request(reqwest::Method::GET, &uri_str);
 
     if let Some(ref param_value) = p_query_created {
-        req_builder = req_builder.query(&[("created", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("created", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_execution_logging {
         req_builder = req_builder.query(&[("execution_logging", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_last_updated {
-        req_builder = req_builder.query(&[("last_updated", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_updated", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_name {
         req_builder = req_builder.query(&[("name", &param_value.to_string())]);
@@ -2110,13 +2110,13 @@ pub async fn policies_event_matcher_list(
         req_builder = req_builder.query(&[("client_ip", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_created {
-        req_builder = req_builder.query(&[("created", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("created", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_execution_logging {
         req_builder = req_builder.query(&[("execution_logging", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_last_updated {
-        req_builder = req_builder.query(&[("last_updated", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_updated", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_model {
         req_builder = req_builder.query(&[("model", &param_value.to_string())]);
@@ -2506,7 +2506,7 @@ pub async fn policies_expression_list(
     let mut req_builder = configuration.client.request(reqwest::Method::GET, &uri_str);
 
     if let Some(ref param_value) = p_query_created {
-        req_builder = req_builder.query(&[("created", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("created", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_execution_logging {
         req_builder = req_builder.query(&[("execution_logging", &param_value.to_string())]);
@@ -2515,7 +2515,7 @@ pub async fn policies_expression_list(
         req_builder = req_builder.query(&[("expression", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_last_updated {
-        req_builder = req_builder.query(&[("last_updated", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_updated", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_name {
         req_builder = req_builder.query(&[("name", &param_value.to_string())]);
@@ -3438,7 +3438,7 @@ pub async fn policies_password_expiry_list(
     let mut req_builder = configuration.client.request(reqwest::Method::GET, &uri_str);
 
     if let Some(ref param_value) = p_query_created {
-        req_builder = req_builder.query(&[("created", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("created", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_days {
         req_builder = req_builder.query(&[("days", &param_value.to_string())]);
@@ -3450,7 +3450,7 @@ pub async fn policies_password_expiry_list(
         req_builder = req_builder.query(&[("execution_logging", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_last_updated {
-        req_builder = req_builder.query(&[("last_updated", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_updated", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_name {
         req_builder = req_builder.query(&[("name", &param_value.to_string())]);
@@ -3791,7 +3791,7 @@ pub async fn policies_password_list(
         req_builder = req_builder.query(&[("check_zxcvbn", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_created {
-        req_builder = req_builder.query(&[("created", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("created", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_error_message {
         req_builder = req_builder.query(&[("error_message", &param_value.to_string())]);
@@ -3803,7 +3803,7 @@ pub async fn policies_password_list(
         req_builder = req_builder.query(&[("hibp_allowed_count", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_last_updated {
-        req_builder = req_builder.query(&[("last_updated", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_updated", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_length_min {
         req_builder = req_builder.query(&[("length_min", &param_value.to_string())]);
@@ -4227,13 +4227,13 @@ pub async fn policies_reputation_list(
         req_builder = req_builder.query(&[("check_username", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_created {
-        req_builder = req_builder.query(&[("created", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("created", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_execution_logging {
         req_builder = req_builder.query(&[("execution_logging", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_last_updated {
-        req_builder = req_builder.query(&[("last_updated", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_updated", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_name {
         req_builder = req_builder.query(&[("name", &param_value.to_string())]);
@@ -4873,13 +4873,13 @@ pub async fn policies_unique_password_list(
     let mut req_builder = configuration.client.request(reqwest::Method::GET, &uri_str);
 
     if let Some(ref param_value) = p_query_created {
-        req_builder = req_builder.query(&[("created", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("created", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_execution_logging {
         req_builder = req_builder.query(&[("execution_logging", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_last_updated {
-        req_builder = req_builder.query(&[("last_updated", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_updated", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_name {
         req_builder = req_builder.query(&[("name", &param_value.to_string())]);

@@ -3762,7 +3762,7 @@ pub async fn core_tokens_list(
         req_builder = req_builder.query(&[("description", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_expires {
-        req_builder = req_builder.query(&[("expires", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("expires", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_expiring {
         req_builder = req_builder.query(&[("expiring", &param_value.to_string())]);
@@ -4636,13 +4636,13 @@ pub async fn core_users_export_create(
     let mut req_builder = configuration.client.request(reqwest::Method::POST, &uri_str);
 
     if let Some(ref param_value) = p_query_date_joined {
-        req_builder = req_builder.query(&[("date_joined", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("date_joined", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_date_joined__gt {
-        req_builder = req_builder.query(&[("date_joined__gt", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("date_joined__gt", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_date_joined__lt {
-        req_builder = req_builder.query(&[("date_joined__lt", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("date_joined__lt", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_email {
         req_builder = req_builder.query(&[("email", &param_value.to_string())]);
@@ -4692,25 +4692,25 @@ pub async fn core_users_export_create(
         req_builder = req_builder.query(&[("is_superuser", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_last_login {
-        req_builder = req_builder.query(&[("last_login", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_login", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_last_login__gt {
-        req_builder = req_builder.query(&[("last_login__gt", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_login__gt", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_last_login__isnull {
         req_builder = req_builder.query(&[("last_login__isnull", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_last_login__lt {
-        req_builder = req_builder.query(&[("last_login__lt", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_login__lt", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_last_updated {
-        req_builder = req_builder.query(&[("last_updated", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_updated", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_last_updated__gt {
-        req_builder = req_builder.query(&[("last_updated__gt", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_updated__gt", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_last_updated__lt {
-        req_builder = req_builder.query(&[("last_updated__lt", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_updated__lt", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_name {
         req_builder = req_builder.query(&[("name", &param_value.to_string())]);
@@ -4977,13 +4977,13 @@ pub async fn core_users_list(
     let mut req_builder = configuration.client.request(reqwest::Method::GET, &uri_str);
 
     if let Some(ref param_value) = p_query_date_joined {
-        req_builder = req_builder.query(&[("date_joined", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("date_joined", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_date_joined__gt {
-        req_builder = req_builder.query(&[("date_joined__gt", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("date_joined__gt", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_date_joined__lt {
-        req_builder = req_builder.query(&[("date_joined__lt", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("date_joined__lt", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_email {
         req_builder = req_builder.query(&[("email", &param_value.to_string())]);
@@ -5039,25 +5039,25 @@ pub async fn core_users_list(
         req_builder = req_builder.query(&[("is_superuser", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_last_login {
-        req_builder = req_builder.query(&[("last_login", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_login", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_last_login__gt {
-        req_builder = req_builder.query(&[("last_login__gt", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_login__gt", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_last_login__isnull {
         req_builder = req_builder.query(&[("last_login__isnull", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_last_login__lt {
-        req_builder = req_builder.query(&[("last_login__lt", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_login__lt", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_last_updated {
-        req_builder = req_builder.query(&[("last_updated", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_updated", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_last_updated__gt {
-        req_builder = req_builder.query(&[("last_updated__gt", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_updated__gt", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_last_updated__lt {
-        req_builder = req_builder.query(&[("last_updated__lt", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("last_updated__lt", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_name {
         req_builder = req_builder.query(&[("name", &param_value.to_string())]);

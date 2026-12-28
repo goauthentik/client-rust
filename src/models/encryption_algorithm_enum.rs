@@ -11,7 +11,6 @@
 use crate::models;
 use serde::{Deserialize, Serialize};
 
-///
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Hash, Serialize, Deserialize)]
 pub enum EncryptionAlgorithmEnum {
     #[serde(rename = "http://www.w3.org/2001/04/xmlenc#aes128-cbc")]

@@ -645,10 +645,10 @@ pub async fn enterprise_license_user_counts_retrieve(
         };
     }
     if let Some(ref param_value) = p_query_end {
-        req_builder = req_builder.query(&[("end", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("end", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_start {
-        req_builder = req_builder.query(&[("start", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("start", &param_value.to_rfc3339())]);
     }
     if let Some(ref user_agent) = configuration.user_agent {
         req_builder = req_builder.header(reqwest::header::USER_AGENT, user_agent.clone());

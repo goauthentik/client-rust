@@ -11,7 +11,6 @@
 use crate::models;
 use serde::{Deserialize, Serialize};
 
-///
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Hash, Serialize, Deserialize)]
 pub enum EventsRequestedEnum {
     #[serde(rename = "https://schemas.openid.net/secevent/caep/event-type/session-revoked")]

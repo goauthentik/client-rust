@@ -11,7 +11,6 @@
 use crate::models;
 use serde::{Deserialize, Serialize};
 
-///
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Hash, Serialize, Deserialize)]
 pub enum ForceBindingEnum {
     #[serde(rename = "urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST")]

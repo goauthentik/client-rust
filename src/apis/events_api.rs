@@ -1366,7 +1366,7 @@ pub async fn events_notifications_list(
         req_builder = req_builder.query(&[("body", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_created {
-        req_builder = req_builder.query(&[("created", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("created", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_event {
         req_builder = req_builder.query(&[("event", &param_value.to_string())]);

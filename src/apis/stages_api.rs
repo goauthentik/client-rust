@@ -9156,7 +9156,7 @@ pub async fn stages_invitation_invitations_list(
         req_builder = req_builder.query(&[("created_by__username", &param_value.to_string())]);
     }
     if let Some(ref param_value) = p_query_expires {
-        req_builder = req_builder.query(&[("expires", &param_value.to_string())]);
+        req_builder = req_builder.query(&[("expires", &param_value.to_rfc3339())]);
     }
     if let Some(ref param_value) = p_query_flow__slug {
         req_builder = req_builder.query(&[("flow__slug", &param_value.to_string())]);
