@@ -834,6 +834,10 @@ docs/ScimProviderGroupRequest.md
 docs/ScimProviderRequest.md
 docs/ScimProviderUser.md
 docs/ScimProviderUserRequest.md
+docs/ScimResourceType.md
+docs/ScimResourceTypeDiscovery.md
+docs/ScimResourceTypeDiscoveryStatusEnum.md
+docs/ScimResourceTypeExtension.md
 docs/ScimSource.md
 docs/ScimSourceGroup.md
 docs/ScimSourceGroupRequest.md
@@ -1830,6 +1834,10 @@ src/models/scim_provider_group_request.rs
 src/models/scim_provider_request.rs
 src/models/scim_provider_user.rs
 src/models/scim_provider_user_request.rs
+src/models/scim_resource_type.rs
+src/models/scim_resource_type_discovery.rs
+src/models/scim_resource_type_discovery_status_enum.rs
+src/models/scim_resource_type_extension.rs
 src/models/scim_source.rs
 src/models/scim_source_group.rs
 src/models/scim_source_group_request.rs

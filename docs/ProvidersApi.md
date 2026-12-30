@@ -109,6 +109,7 @@ Method | HTTP request | Description
 [**providers_scim_groups_used_by_list**](ProvidersApi.md#providers_scim_groups_used_by_list) | **GET** /providers/scim_groups/{id}/used_by/ | 
 [**providers_scim_list**](ProvidersApi.md#providers_scim_list) | **GET** /providers/scim/ | 
 [**providers_scim_partial_update**](ProvidersApi.md#providers_scim_partial_update) | **PATCH** /providers/scim/{id}/ | 
+[**providers_scim_resource_types_retrieve**](ProvidersApi.md#providers_scim_resource_types_retrieve) | **GET** /providers/scim/{id}/resource_types/ | 
 [**providers_scim_retrieve**](ProvidersApi.md#providers_scim_retrieve) | **GET** /providers/scim/{id}/ | 
 [**providers_scim_sync_object_create**](ProvidersApi.md#providers_scim_sync_object_create) | **POST** /providers/scim/{id}/sync/object/ | 
 [**providers_scim_sync_status_retrieve**](ProvidersApi.md#providers_scim_sync_status_retrieve) | **GET** /providers/scim/{id}/sync/status/ | 
@@ -3461,6 +3462,37 @@ Name | Type | Description  | Required | Notes
 ### HTTP request headers
 
 - **Content-Type**: application/json
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## providers_scim_resource_types_retrieve
+
+> models::ScimResourceTypeDiscovery providers_scim_resource_types_retrieve(id, refresh)
+
+
+Inspect the destination's advertised resource types without changing sync behavior.
+
+### Parameters
+
+
+Name | Type | Description  | Required | Notes
+------------- | ------------- | ------------- | ------------- | -------------
+**id** | **i32** | A unique integer value identifying this SCIM Provider. | [required] |
+**refresh** | Option<**bool**> | Bypass the cached discovery result. |  |[default to false]
+
+### Return type
+
+[**models::ScimResourceTypeDiscovery**](SCIMResourceTypeDiscovery.md)
+
+### Authorization
+
+[authentik](../README.md#authentik)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
 - **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
